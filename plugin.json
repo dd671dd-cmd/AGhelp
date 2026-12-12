@@ -1,0 +1,12 @@
+{
+  "name": "agy-model-guide",
+  "displayName": "Шпаргалка ИИ-моделей",
+  "version": "1.0.0",
+  "description": "Интерактивная боковая панель-шпаргалка с подсказками при наведении для всех моделей Antigravity (Gemini 4 Neon, Carbon, Hydrogen, Orchestrator, Claude Opus/Sonnet 5.5) и расходом лимитов.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Открой шпаргалку ИИ-моделей в боковой панели",
+    "Какую модель выбрать для моей текущей задачи, чтобы сэкономить лимиты?",
+    "Объясни разницу между Orchestrator, Neon и Carbon"
+  ]
+}
